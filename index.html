@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Buy — On-Demand Fuel Delivery in Akure</title>
+    <!-- Google Fonts: Urbanist & IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Urbanist:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="index.html" class="brand-link-wrap">
+                    <div class="logo-wrapper">
+                        <!-- Exact Fuel Nozzle SVG Silhouette with Solid Mode-Aware Fill -->
+                        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="currentColor" stroke="none">
+                            <path d="M35 32 L20 18 L26 13 L41 27" fill="none" stroke="currentColor" stroke-width="4"/>
+                            <line x1="38" y1="29" x2="43" y2="34" stroke="currentColor" stroke-width="3"/>
+                            <path d="M15 22 C15 22, 12 26, 12 28 C12 30, 13.8 31.5, 16 31.5 C18.2 31.5, 20 30, 20 28 C20 26, 17 22, 17 22 Z" fill="currentColor"/>
+                            <path d="M41 33 L62 48 L78 78 L65 88 L40 50 Z" fill="currentColor"/>
+                            <!-- Hollow Cutouts & Accents -->
+                            <rect x="44" y="37" width="4" height="10" rx="2" fill="var(--bg-primary)" transform="rotate(35 44 37)"/>
+                            <rect x="51" y="42" width="4" height="8" rx="2" fill="var(--bg-primary)" transform="rotate(35 51 42)"/>
+                            <path d="M52 65 C52 65, 45 72, 48 78 C51 84, 60 82, 65 77" fill="none" stroke="var(--bg-primary)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <span class="brand-text">Fuel Buy</span>
+                </a>
+            </div>
+            
+            <div class="nav-links-container" id="navLinks">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-page="index.html">Home</a></li>
+                    <li><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
+                    <li><a href="products.html" class="nav-link" data-page="products.html">Products & Calculator</a></li>
+                    <li><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="themeToggleBtn" class="theme-toggle-btn spotlight-btn" aria-label="Toggle Dark/Light Mode">
+                        <span class="theme-icon-wrap" id="themeIconWrap">
+                            <svg class="theme-svg moon-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                            <svg class="theme-svg sun-svg hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        </span> 
+                        <span class="theme-text">Dark Mode</span>
+                    </button>
+                </div>
+            </div>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="main-container">
+        
+        <!-- HOME PAGE HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-grid">
+                <!-- Left Column: Typewriter & CTA -->
+                <div class="hero-content">
+                    <div class="badge-tag">[ AKURE'S PREMIER ENERGY DISPATCH ]</div>
+                    <h1 class="hero-title">
+                        <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                    </h1>
+                    <p class="hero-subtitle">Precision-Metered Fuel Delivered Straight to Your Gate in Akure</p>
+                    <p class="hero-desc">
+                        Welcome to Fuel Buy. Eliminate filling station queues, long delays, and jerrycan handling hazards. We bring depot-verified Petroleum, Diesel, and Cooking Gas directly to residential estates, offices, and industrial hubs across Akure 24/7.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="products.html" class="btn btn-primary spotlight-btn">Order Fuel Now</a>
+                        <a href="about.html" class="btn btn-secondary spotlight-btn">Explore Our Network</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">24/7</span>
+                            <span class="stat-label">Dispatch Service</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Calibrated Meters</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num"><45m</span>
+                            <span class="stat-label">Average Delivery</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Naked 3D Holographic Fuel Nozzle on Flat Circular Emitter Discs -->
+                <div class="hero-visual">
+                    <div class="hologram-container" id="hologramContainer">
+                        <!-- Concentric 3D Perspective Emitter Discs -->
+                        <div class="emitter-disc disc-3"></div>
+                        <div class="emitter-disc disc-2"></div>
+                        <div class="emitter-disc disc-1"></div>
+                        <div class="hologram-light-beam"></div>
+                        
+                        <!-- Floating Naked 3D Fuel Nozzle SVG Core -->
+                        <div class="hologram-core" id="hologramCore">
+                            <svg class="holo-nozzle-svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M35 32 L20 18 L26 13 L41 27" fill="none" stroke="currentColor" stroke-width="3"/>
+                                <line x1="38" y1="29" x2="43" y2="34" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M15 22 C15 22, 12 26, 12 28 C12 30, 13.8 31.5, 16 31.5 C18.2 31.5, 20 30, 20 28 C20 26, 17 22, 17 22 Z" fill="var(--accent-orange)" stroke="none"/>
+                                <path d="M41 33 L62 48 L78 78 L65 88 L40 50 Z" fill="var(--bg-secondary)" stroke="currentColor" stroke-width="3"/>
+                                <rect x="44" y="37" width="4" height="10" rx="2" fill="var(--accent-orange)" transform="rotate(35 44 37)"/>
+                                <rect x="51" y="42" width="4" height="8" rx="2" fill="var(--accent-orange)" transform="rotate(35 51 42)"/>
+                                <path d="M52 65 C52 65, 45 72, 48 78 C51 84, 60 82, 65 77" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                                <path d="M56 70 C56 70, 53 74, 55 76" fill="none" stroke="var(--accent-orange)" stroke-width="3"/>
+                            </svg>
+                            <div class="holo-prompt">
+                                <span class="pulse-dot"></span> Click to Toggle Holographic Brief
+                            </div>
+                        </div>
+
+                        <!-- Expandable Holographic Brief Panel -->
+                        <div class="hologram-panel hidden" id="hologramPanel">
+                            <h3>Fuel Buy Quick-Brief</h3>
+                            <p>
+                                Operating across all axes of Akure (Araromi, Alagbaka, FUTA South Gate, Ijapo, Oba Adesida, and beyond). We provide secure, metered, and anti-static logistics for PMS, AGO, and LPG with real-time dispatch monitoring.
+                            </p>
+                            <a href="about.html" class="btn btn-sm btn-primary spotlight-btn">Read Full History</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Preview Banner Section -->
+        <section class="featured-preview-section">
+            <div class="section-header">
+                <span class="section-tag">[ ADVANCED FLEET LOGISTICS ]</span>
+                <h2 class="section-heading">Akure's Most Reliable Energy Pipeline</h2>
+                <p class="section-sub">Equipped with certified anti-static tankers, digital flow meters, and rapid dispatch response.</p>
+            </div>
+            <div class="preview-banner-card">
+                <img src="images/fleet.jpg" alt="Fuel Buy Fleet Dispatch Tanker" class="preview-banner-img" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545893835-223e054d507d?auto=format&fit=crop&w=1200&q=80';">
+                <div class="preview-banner-overlay">
+                    <h3>Direct Doorstep Delivery to Homes & Estates</h3>
+                    <p>No more long queues or dangerous home storage. Order verified fuel in seconds.</p>
+                    <a href="products.html" class="btn btn-primary spotlight-btn">Configure Your Order</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-text">Fuel Buy</span>
+                <p>On-Demand Fuel Delivery Station in Akure, Ondo State.</p>
+                <div class="footer-social-row">
+                    <!-- Instagram (Inactive Placeholder) -->
+                    <a href="#" class="social-icon-link spotlight-btn" aria-label="Instagram (Coming Soon)" onclick="event.preventDefault(); alert('Instagram integration coming soon!');">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <!-- LinkedIn (Inactive Placeholder) -->
+                    <a href="#" class="social-icon-link spotlight-btn" aria-label="LinkedIn (Coming Soon)" onclick="event.preventDefault(); alert('LinkedIn integration coming soon!');">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <!-- Gmail (Active) -->
+                    <a href="mailto:sammygold190@gmail.com" class="social-icon-link spotlight-btn" aria-label="Email Us via Gmail">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <!-- GitHub (Active) -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-link spotlight-btn" aria-label="GitHub Repository">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products & Calculator</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-meta">
+                <h4>Station Info</h4>
+                <p>No. 13, SK Bright, Araromi, Akure, Ondo State</p>
+                <p>Phone: 07042605530 | Email: sammygold190@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Fuel Buy Akure. Developed by Abisoye Samuel Roland (Matric No: 202660094436CB) — New Horizon Web Development Project.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

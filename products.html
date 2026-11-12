@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products & Order Calculator — Fuel Buy Akure</title>
+    <!-- Google Fonts: Urbanist & IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Urbanist:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="index.html" class="brand-link-wrap">
+                    <div class="logo-wrapper">
+                        <!-- Exact Fuel Nozzle SVG Silhouette with Solid Mode-Aware Fill -->
+                        <svg class="brand-logo-svg" viewBox="0 0 100 100" fill="currentColor" stroke="none">
+                            <path d="M35 32 L20 18 L26 13 L41 27" fill="none" stroke="currentColor" stroke-width="4"/>
+                            <line x1="38" y1="29" x2="43" y2="34" stroke="currentColor" stroke-width="3"/>
+                            <path d="M15 22 C15 22, 12 26, 12 28 C12 30, 13.8 31.5, 16 31.5 C18.2 31.5, 20 30, 20 28 C20 26, 17 22, 17 22 Z" fill="currentColor"/>
+                            <path d="M41 33 L62 48 L78 78 L65 88 L40 50 Z" fill="currentColor"/>
+                            <rect x="44" y="37" width="4" height="10" rx="2" fill="var(--bg-primary)" transform="rotate(35 44 37)"/>
+                            <rect x="51" y="42" width="4" height="8" rx="2" fill="var(--bg-primary)" transform="rotate(35 51 42)"/>
+                            <path d="M52 65 C52 65, 45 72, 48 78 C51 84, 60 82, 65 77" fill="none" stroke="var(--bg-primary)" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <span class="brand-text">Fuel Buy</span>
+                </a>
+            </div>
+            
+            <div class="nav-links-container" id="navLinks">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" data-page="index.html">Home</a></li>
+                    <li><a href="about.html" class="nav-link" data-page="about.html">About</a></li>
+                    <li><a href="products.html" class="nav-link" data-page="products.html">Products & Calculator</a></li>
+                    <li><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button id="themeToggleBtn" class="theme-toggle-btn spotlight-btn" aria-label="Toggle Dark/Light Mode">
+                        <span class="theme-icon-wrap" id="themeIconWrap">
+                            <svg class="theme-svg moon-svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                            <svg class="theme-svg sun-svg hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        </span> 
+                        <span class="theme-text">Dark Mode</span>
+                    </button>
+                </div>
+            </div>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="main-container">
+        
+        <!-- PRODUCTS & LIVE ORDER CALCULATOR SECTION -->
+        <section id="products" class="products-section">
+            <div class="section-header">
+                <span class="section-tag">[ LIVE PRICING & DISPATCH ]</span>
+                <h2 class="section-heading">Our Fuel Products & Instant Order Calculator</h2>
+                <p class="section-sub">Select a product below to populate our live pricing calculator and configure your doorstep delivery in Akure.</p>
+            </div>
+
+            <!-- 3 Fuel Products Grid -->
+            <div class="products-grid">
+                <!-- Product 1: Petrol (PMS) -->
+                <div class="product-card" data-product="pms" data-price="1360">
+                    <div class="product-badge">Most Popular</div>
+                    <div class="product-img-wrap">
+                        <img src="images/Petrol.jpg" alt="Petrol PMS Fuel Station" class="product-img" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545893835-223e054d507d?auto=format&fit=crop&w=600&q=80';">
+                    </div>
+                    <div class="product-body">
+                        <h3>Petrol (PMS)</h3>
+                        <div class="product-price-tag">₦1,300 – ₦1,420 / Liter</div>
+                        <div class="active-rate-display">Active Rate: <strong>₦1,360/L</strong></div>
+                        <p class="product-desc">High-octane, depot-verified PMS engineered for modern vehicles and residential petrol generators.</p>
+                        <button class="btn btn-primary select-product-btn spotlight-btn" data-target="pms">Select for Order</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Diesel (AGO) -->
+                <div class="product-card" data-product="ago" data-price="1820">
+                    <div class="product-badge ago-badge">Heavy Duty</div>
+                    <div class="product-img-wrap">
+                        <img src="images/diesel.jpg" alt="Diesel AGO Tanker" class="product-img" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?auto=format&fit=crop&w=600&q=80';">
+                    </div>
+                    <div class="product-body">
+                        <h3>Diesel (AGO)</h3>
+                        <div class="product-price-tag">₦1,730 – ₦1,900+ / Liter</div>
+                        <div class="active-rate-display">Active Rate: <strong>₦1,820/L</strong></div>
+                        <p class="product-desc">Clean, low-sulfur Automotive Gas Oil for commercial generators, residential estates, hospitals, and heavy machinery.</p>
+                        <button class="btn btn-primary select-product-btn spotlight-btn" data-target="ago">Select for Order</button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Cooking Gas (LPG) -->
+                <div class="product-card" data-product="lpg" data-price="1480">
+                    <div class="product-badge lpg-badge">Household Clean Energy</div>
+                    <div class="product-img-wrap">
+                        <img src="images/gas.jpg" alt="Cooking Gas LPG Cylinder" class="product-img" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585336261022-6fc0e59fc6c5?auto=format&fit=crop&w=600&q=80';">
+                    </div>
+                    <div class="product-body">
+                        <h3>Cooking Gas (LPG)</h3>
+                        <div class="product-price-tag">₦1,350 – ₦1,620 / kg</div>
+                        <div class="active-rate-display">Active Rate: <strong>₦1,480/kg</strong></div>
+                        <p class="product-desc">Safe, accurate weight-measured Liquefied Petroleum Gas cylinder refilling and doorstep swap service.</p>
+                        <button class="btn btn-primary select-product-btn spotlight-btn" data-target="lpg">Select for Order</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Calculator & Split-Screen Order Configurator -->
+            <div class="calculator-wrapper">
+                <div class="calculator-header">
+                    <h3>Live Fuel Order Calculator</h3>
+                    <p>Configure your quantity, input your Akure delivery location, and view instant live totals.</p>
+                </div>
+                
+                <div class="calculator-grid">
+                    <!-- Left Form Panel -->
+                    <form id="orderCalculatorForm" class="calc-form">
+                        <div class="form-group">
+                            <label for="calcProductSelect">Select Fuel Product:</label>
+                            <select id="calcProductSelect" class="form-control" required>
+                                <option value="pms">Petrol (PMS) — ₦1,360 / Liter</option>
+                                <option value="ago">Diesel (AGO) — ₦1,820 / Liter</option>
+                                <option value="lpg">Cooking Gas (LPG) — ₦1,480 / kg</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="calcQuantityInput" id="quantityLabel">Quantity (Liters) [Min: 5, Max: 5,000]:</label>
+                            <input type="number" id="calcQuantityInput" class="form-control" min="5" max="5000" value="25" required>
+                            <span class="input-hint">Minimum order: 5 Units</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="calcAddressInput">Akure Delivery Address:</label>
+                            <input type="text" id="calcAddressInput" class="form-control" placeholder="e.g., Plot 4, Alagbaka GRA, Akure" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="calcPhoneInput">Phone Number:</label>
+                            <input type="tel" id="calcPhoneInput" class="form-control" placeholder="e.g., 07042605530" required>
+                        </div>
+
+                        <button type="button" id="generateTicketBtn" class="btn btn-primary btn-block spotlight-btn">Generate Order Summary</button>
+                    </form>
+
+                    <!-- Right Live Summary Preview Panel -->
+                    <div class="calc-summary-panel">
+                        <div class="summary-card">
+                            <h4>Dispatch Cost Breakdown</h4>
+                            <div class="summary-row">
+                                <span>Selected Product:</span>
+                                <span id="sumProductName">Petrol (PMS)</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Unit Price:</span>
+                                <span id="sumUnitPrice">₦1,360</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Quantity:</span>
+                                <span id="sumQuantity">25 Liters</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Fuel Subtotal:</span>
+                                <span id="sumSubtotal">₦34,000</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Akure Flat Delivery Fee:</span>
+                                <span id="sumDeliveryFee">₦1,500</span>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-row grand-total-row">
+                                <span>Grand Total:</span>
+                                <span id="sumGrandTotal">₦35,500</span>
+                            </div>
+                        </div>
+
+                        <!-- Generated Ticket Modal/Box -->
+                        <div id="orderTicketContainer" class="order-ticket hidden">
+                            <div class="ticket-header">
+                                <h5>
+                                    <svg class="inline-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+                                    Fuel Buy Dispatch Ticket
+                                </h5>
+                                <span class="ticket-status">VERIFIED</span>
+                            </div>
+                            <div class="ticket-body" id="ticketBodyContent">
+                                <!-- Populated dynamically by JS -->
+                            </div>
+                            <p class="ticket-notice">* Front-end order preview generated successfully. Our dispatcher will call you to confirm payment and dispatch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-text">Fuel Buy</span>
+                <p>On-Demand Fuel Delivery Station in Akure, Ondo State.</p>
+                <div class="footer-social-row">
+                    <!-- Instagram (Inactive Placeholder) -->
+                    <a href="#" class="social-icon-link spotlight-btn" aria-label="Instagram (Coming Soon)" onclick="event.preventDefault(); alert('Instagram integration coming soon!');">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <!-- LinkedIn (Inactive Placeholder) -->
+                    <a href="#" class="social-icon-link spotlight-btn" aria-label="LinkedIn (Coming Soon)" onclick="event.preventDefault(); alert('LinkedIn integration coming soon!');">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <!-- Gmail (Active) -->
+                    <a href="mailto:sammygold190@gmail.com" class="social-icon-link spotlight-btn" aria-label="Email Us via Gmail">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </a>
+                    <!-- GitHub (Active) -->
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-link spotlight-btn" aria-label="GitHub Repository">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products & Calculator</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-meta">
+                <h4>Station Info</h4>
+                <p>No. 13, SK Bright, Araromi, Akure, Ondo State</p>
+                <p>Phone: 07042605530 | Email: sammygold190@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Fuel Buy Akure. Developed by Abisoye Samuel Roland (Matric No: 202660094436CB) — New Horizon Web Development Project.</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
